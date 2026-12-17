@@ -20,3 +20,7 @@ See the following pages for more information:
 Release 2026.4 (7.0 R1)
 
 Version 7.0.16.1
+
+## License
+
+Use of this SDK is subject to the [Dragon Medical SpeechKit SDK Integration Terms](LICENSE.md).
